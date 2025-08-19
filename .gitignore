@@ -1,0 +1,29 @@
+# виртуальное окружение
+.venv/
+venv/
+
+# кэш и сборка
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+
+# IDE
+.idea/
+.vscode/
+
+# данные и секреты
+.env
+.env.*
+*.xlsx
+*.xls
+*.csv
+
+# логи
+*.log
+
+# системные файлы
+.DS_Store
+Thumbs.db
